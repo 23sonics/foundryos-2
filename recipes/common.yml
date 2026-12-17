@@ -26,6 +26,7 @@ modules:
         - waydroid
         - mediawriter
         - lzip
+        - firefox
 
   # Docker
   - type: dnf
